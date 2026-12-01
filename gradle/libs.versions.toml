@@ -2,7 +2,7 @@
 assertj = "3.27.7"
 mockito = "5.25.0"
 jsr305 = "3.0.2"
-junit = "5.14.4"
+junit = "5.14.5"
 slf4j = "2.0.20"
 logback = "1.6.8"
 spring-javaformat = "0.0.48"
